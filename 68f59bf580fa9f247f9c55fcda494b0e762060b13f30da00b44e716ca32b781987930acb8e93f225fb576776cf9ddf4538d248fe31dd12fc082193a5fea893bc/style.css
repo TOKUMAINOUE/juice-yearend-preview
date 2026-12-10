@@ -1,0 +1,67 @@
+:root {
+  color-scheme: dark;
+  --back: #11100f;
+  --panel: #191714;
+  --line: #3c342c;
+  --text: #fff5e8;
+  --muted: #d3c5b6;
+  --accent: #ffb43e;
+  font-family: system-ui, -apple-system, "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--back); color: var(--text); line-height: 1.55; }
+a { color: var(--muted); text-underline-offset: 0.2em; }
+.wrap { width: min(1080px, calc(100% - 48px)); margin-inline: auto; }
+.top { border-bottom: 1px solid var(--line); }
+.top-inner { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 0.875rem; }
+.top-inner span { color: var(--accent); text-align: right; }
+.event { margin: clamp(24px, 5vw, 62px) 0 40px; border: 1px solid var(--line); }
+.poster { display: grid; grid-template-columns: 0.9fr 1.1fr; background: linear-gradient(125deg, #23180e, #11100f 63%); }
+.poster-title { padding: clamp(23px, 4vw, 52px); }
+.mark { display: block; width: clamp(110px, 14vw, 192px); height: auto; mix-blend-mode: screen; margin: 0 0 18px -12px; }
+.artist, .subtitle { margin: 0; }
+.artist { display: block; letter-spacing: 0; line-height: 1.35; margin-bottom: 8px; font-size: clamp(1rem, 2vw, 1.3rem); font-weight: 750; }
+h1 { margin: 5px 0 15px; }
+.tour-name { display: block; font-family: Impact, "Arial Black", system-ui, sans-serif; font-size: clamp(3.4rem, 8.2vw, 7.6rem); font-weight: 950; letter-spacing: -0.075em; line-height: 0.84; }
+.subtitle { color: var(--accent); letter-spacing: 0.1em; font-weight: 700; }
+.photo { position: relative; min-width: 0; min-height: 100%; margin: 0; }
+.photo img { display: block; width: 100%; height: 100%; position: absolute; object-fit: cover; object-position: center; }
+figcaption { position: absolute; inset: auto 0 0; padding: 24px 14px 9px; background: linear-gradient(transparent, #110e0bef); color: var(--text); text-align: right; font-size: 0.7rem; }
+figcaption a { color: inherit; }
+.event-info { background: var(--panel); border-top: 1px solid var(--line); padding: clamp(20px, 3.5vw, 36px) clamp(20px, 4vw, 52px); }
+.section-head, .event-footer { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+h2 { margin: 0; font-size: 1.3rem; }
+.status { flex-shrink: 0; border: 1px solid #675239; color: var(--accent); border-radius: 100px; padding: 4px 12px; font-size: 0.9rem; font-weight: 750; }
+.status small { font-weight: 500; margin-left: 4px; }
+.event-info > p, .event-footer p { color: var(--muted); }
+dl { display: grid; grid-template-columns: 1fr 2fr; gap: 18px; margin: 24px 0; padding: 18px 0; border-block: 1px solid var(--line); }
+dt { color: var(--muted); font-size: 0.8rem; }
+dd { margin: 4px 0 0; font-weight: 700; }
+dd small { font-weight: 400; }
+.event-footer p { margin: 0; font-size: 0.85rem; }
+button { min-height: 46px; padding: 9px 17px; border: 1px solid transparent; border-radius: 5px; background: var(--accent); color: #211306; font: inherit; font-weight: 750; cursor: pointer; }
+button:hover { background: #ffca72; }
+button:focus-visible, a:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+button span { margin-left: 12px; }
+dialog { width: min(540px, calc(100% - 32px)); padding: 26px; border: 1px solid #675239; border-radius: 12px; background: var(--panel); color: var(--text); }
+dialog::backdrop { background: #080605c9; }
+.dialog-label { margin: 0 0 6px; color: var(--accent); font-weight: 700; font-size: 0.8rem; }
+dialog ul { padding-left: 1.4em; }
+dialog li + li { margin-top: 6px; }
+.dialog-actions { display: flex; justify-content: flex-end; flex-wrap: wrap; gap: 10px; }
+.secondary, .secondary:hover { background: transparent; color: var(--text); border-color: #675239; }
+#feedback { color: var(--accent); }
+#feedback:empty { margin: 0; }
+
+@media (max-width: 660px) {
+  .wrap { width: calc(100% - 28px); }
+  .poster { grid-template-columns: 1fr; }
+  .poster-title { padding: 20px 20px 24px; }
+  .mark { width: 122px; margin-bottom: 11px; }
+  .tour-name { font-size: clamp(3.7rem, 13vw, 5.3rem); }
+  h1 br { display: none; }
+  .photo { aspect-ratio: 810 / 533; }
+  dl { grid-template-columns: 1fr; gap: 11px; margin: 17px 0; }
+  .event-footer { align-items: stretch; flex-direction: column; }
+}
