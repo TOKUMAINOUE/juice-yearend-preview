@@ -11,14 +11,19 @@
   <script src="preview.js" defer></script>
 </head>
 <body>
-  <header class="top"><div class="wrap top-inner"><strong>年末ライブ鑑賞会</strong><span>非公式・友人向けプレビュー</span></div></header>
+  <header class="top"><div class="wrap top-inner"><strong>年末ライブ鑑賞会</strong><span>非公式プレビュー</span></div></header>
   <main class="wrap">
+    <div class="section-head listing">
+      <h1>イベント受付</h1>
+      <span class="status">受付中</span>
+    </div>
     <article class="event" aria-labelledby="event-title">
       <div class="poster">
         <div class="poster-title">
-          <img class="mark" src="event-logo.jpg" width="2000" height="858" alt="">
-          <h1 id="event-title"><span class="artist">Juice=Juice CONCERT 2026 FINAL</span><span class="tour-name">ON THE <br>ROAD</span></h1>
-          <p class="subtitle">年末ライブ映像鑑賞会</p>
+          <div class="mark-frame">
+            <img class="mark" src="event-logo.jpg" width="2000" height="858" alt="">
+          </div>
+          <h2 id="event-title"><span class="artist">Juice=Juice CONCERT 2026 FINAL</span><span class="tour-name">ON THE ROAD</span></h2>
         </div>
         <figure class="photo">
           <img src="https://helloproject.com/upload/images/aa59fc9e55f334273190c0ece0cbabe34e769a926b56f4133cea3670653a7f75.webp" width="810" height="533" alt="Juice=Juiceのグループ写真">
@@ -26,17 +31,13 @@
         </figure>
       </div>
       <section class="event-info" aria-labelledby="event-info-title">
-        <div class="section-head">
-          <h2 id="event-info-title">イベント案内</h2>
-          <span class="status">受付中 <small>デモ</small></span>
-        </div>
-        <p>懐かしい曲から最近のステージまで、Juice=Juiceの歴代ライブ映像を3部とアンコールで振り返ります。上映は約2時間25分を予定しています。</p>
+        <h3 id="event-info-title">開催概要</h3>
         <dl>
           <div><dt>日時候補</dt><dd><time datetime="2026-12-17T20:00:00+09:00">12月17日（木）20:00</time></dd></div>
           <div><dt>会場（予定）</dt><dd>PASELA SHIBUYA</dd></div>
         </dl>
         <div class="event-footer">
-          <p>日時・会場は調整中です。<br>このページでは予約や申し込みは確定しません。</p>
+          <p>上映時間は約2時間25分を予定しています。</p>
           <button id="open-details" type="button">受付詳細を見る <span aria-hidden="true">→</span></button>
         </div>
       </section>
@@ -44,18 +45,17 @@
   </main>
 
   <dialog aria-labelledby="details-title" id="details">
-    <p class="dialog-label">非公式・操作デモ</p>
-    <h2 id="details-title">ON THE ROAD 参加受付</h2>
+    <h2 id="details-title">ON THE ROAD 参加受付のプレビュー</h2>
+    <p>この画面から申し込みは送信されません。</p>
     <ul>
-      <li>友人同士でライブ映像を観る鑑賞会です。アーティスト本人の出演はありません。</li>
+      <li>ライブ映像の鑑賞会です。アーティスト本人の出演はありません。</li>
       <li>集合場所と時刻は、確定後に主催者からご案内します。</li>
       <li>ペンライトをお持ちの方はご持参ください。</li>
-      <li>参加希望は、この案内を送った人に直接お伝えください。</li>
     </ul>
     <p id="feedback" role="status"></p>
     <div class="dialog-actions">
       <button id="close-details" class="secondary" type="button" autofocus>閉じる</button>
-      <button id="apply" type="button">参加を申し込む（デモ）</button>
+      <button id="apply" type="button">参加を申し込む</button>
     </div>
   </dialog>
 </body>

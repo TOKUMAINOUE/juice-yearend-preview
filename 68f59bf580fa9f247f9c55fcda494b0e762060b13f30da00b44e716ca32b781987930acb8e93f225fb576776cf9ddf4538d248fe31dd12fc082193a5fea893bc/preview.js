@@ -9,5 +9,5 @@ document.querySelector('#open-details').addEventListener('click', () => {
 document.querySelector('#close-details').addEventListener('click', () => details.close());
 
 document.querySelector('#apply').addEventListener('click', () => {
-  feedback.textContent = 'デモの操作が完了しました。申し込みは送信されていません。';
+  feedback.textContent = '申し込みは送信されていません。';
 });
